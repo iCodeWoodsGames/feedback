@@ -1,0 +1,58 @@
+name: "🐞 Bug Report / 报告问题"
+description: "Report a crash, glitch, stuck UI, or gameplay bug / 报告崩溃、卡死、显示异常或玩法 Bug"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! English, 中文, Русский, Español, and Português are all welcome.
+        **This page is public** — please do not post personal email addresses or private account details. For private messages, email `icodewoods@gmail.com`.
+  - type: dropdown
+    id: game
+    attributes:
+      label: "Game / 游戏"
+      options:
+        - "Fate Legion / 命运军团"
+        - "Mini Mart Rush / 迷你超市大亨"
+        - "Three Kingdoms: Grand Stratagem / 三国·天下弈"
+        - "Other / 其他"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version & Portal / 版本与平台"
+      description: "e.g. v3.0.1 · itch.io / Playhop / CrazyGames / Poki (auto-filled when opened from the game)"
+      placeholder: "v3.0.1 · itch"
+  - type: input
+    id: env
+    attributes:
+      label: "Browser & Device / 浏览器与设备"
+      description: "e.g. Chrome · macOS · 1280x720, Safari · iOS"
+      placeholder: "Chrome · Windows · 1280x720"
+  - type: input
+    id: summary
+    attributes:
+      label: "One-Line Summary / 一句话概括问题"
+      placeholder: "Shop button unresponsive after wave 5 / 第 5 波后商店按钮点不动"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "What Happened & Steps to Reproduce / 问题经过与复现步骤"
+      description: "Screenshots or pasted save/diagnostic info are super helpful!"
+      placeholder: |
+        1. ...
+        2. ...
+        Expected / 预期：
+        Actual / 实际：
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "In-Game Diagnostic Slip (Optional) / 游戏内复制的诊断信息（选填）"
+      description: "Paste the text copied from the in-game Feedback / Diagnostics panel if available."
+      render: text

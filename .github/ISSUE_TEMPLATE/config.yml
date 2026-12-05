@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "💬 Player Discussions / 玩家讨论区"
+    url: https://github.com/iCodeWoodsGames/feedback/discussions
+    about: "Strategy talk, sharing records/builds, and questions / 攻略交流、晒战绩与提问"
+  - name: "💘 Oops! Fix the Wi-Fi Tracker / 《恋综修网线》反馈仓"
+    url: https://github.com/oopswifi/oopswifi.github.io/issues
+    about: "Dedicated public issue tracker for Oops! I'm Just Here to Fix the Wi-Fi"

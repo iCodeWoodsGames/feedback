@@ -1,0 +1,28 @@
+name: "💡 Suggestion & Balance Idea / 意见建议"
+description: "Suggest a new feature, QoL improvement, or balance tweak / 提新功能、体验优化或数值平衡建议"
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We read every suggestion! English, 中文, Русский, Español, and Português are all welcome.
+        For general chat or sharing high scores/builds, feel free to use [Discussions](https://github.com/iCodeWoodsGames/feedback/discussions).
+  - type: dropdown
+    id: game
+    attributes:
+      label: "Game / 游戏"
+      options:
+        - "Fate Legion / 命运军团"
+        - "Mini Mart Rush / 迷你超市大亨"
+        - "Three Kingdoms: Grand Stratagem / 三国·天下弈"
+        - "Studio / General / 工作室综合"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your Idea or Feedback / 你的想法或建议"
+      description: "What would make the game more fun or easier to play?"
+    validations:
+      required: true
