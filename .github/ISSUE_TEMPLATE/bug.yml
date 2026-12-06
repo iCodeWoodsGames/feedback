@@ -8,15 +8,12 @@ body:
       value: |
         Thanks for reporting! English, 中文, Русский, Español, and Português are all welcome.
         **This page is public** — please do not post personal email addresses or private account details. For private messages, email `icodewoods@gmail.com`.
-  - type: dropdown
+  - type: input
     id: game
     attributes:
       label: "Game / 游戏"
-      options:
-        - "Fate Legion / 命运军团"
-        - "Mini Mart Rush / 迷你超市大亨"
-        - "Three Kingdoms: Grand Stratagem / 三国·天下弈"
-        - "Other / 其他"
+      description: "Auto-filled when opened from the in-game Feedback button. Otherwise enter one of: Fate Legion / 命运军团 · Mini Mart Rush / 迷你超市大亨 · Three Kingdoms: Grand Stratagem / 三国·天下弈 · Other / 其他"
+      placeholder: "Fate Legion / Mini Mart Rush / 三国·天下弈 …"
     validations:
       required: true
   - type: input
