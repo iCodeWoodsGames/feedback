@@ -3,7 +3,7 @@
 Welcome! This public hub collects bug reports, gameplay balance feedback, and feature ideas for **iCodeWoodsGames** web games:
 
 - ⚔️ **Fate Legion**（《命运军团》） — Fantasy Roguelite Auto-Battler
-- 🛒 **Mini Mart Rush**（《迷你超市大亨》） — 2.5D Supermarket Tycoon
+- 🛒 **Mini Mart Rush**（《迷你超市大亨》） — 2.5D Supermarket Tycoon · [![Play Mini Mart Rush on Foundplay](https://foundplay.io/badge/mini-mart-rush-919955.svg?style=verified)](https://foundplay.io/games/mini-mart-rush-919955?utm_source=badge)
 - 🏯 **Three Kingdoms: Grand Stratagem**（《三国·天下弈》） — Three Kingdoms Grand Strategy × Real-Time Battles
 
 > Looking for *Oops! I'm Just Here to Fix the Wi-Fi*（《糟了！我只是来恋综修网线的》）? Its dedicated public tracker lives at [oopswifi/oopswifi.github.io](https://github.com/oopswifi/oopswifi.github.io/issues).
